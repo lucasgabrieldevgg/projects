@@ -1,0 +1,77 @@
+{
+  "skill_name": "projects",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Make me a project — a site for my bakery with the menu and a contact form.",
+      "expected_output": "Does NOT scaffold yet. Sizes the work (small-to-real product), says the classification, runs ONE batched round: who orders / what exists today (Instagram? WhatsApp?), the one thing v1 must do, who provides menu text and photos, hosting preference, 2-3 reference sites. Classifies product type (web app or content site - visible skips recorded). Writes intent.md (done-when / must-not-change / out-of-scope with the tempting deferred items named), proposes the boring default stack (Next.js or Astro per answers) for confirmation, THEN scaffolds with the recipe and ends at the green smoke test + first commit. Never picks the stack silently.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I have a PRD draft for a habit tracker here (pasted). Build it.",
+      "expected_output": "SHAPE mode: reads the artifact first, does NOT re-interview what it already answers. Classifies product type (mobile app probes if specified, else web app). Gaps found in the PRD get ONE batched question round (or fast-path [ASSUMPTION] tags if the user is impatient), not a re-run of the full interview. Shapes intent.md from the PRD (done-when / must-not-change / out-of-scope), records visible skips, checks auth/data/deploy decisions exist or asks exactly those, then routes to decisions + scaffold.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": " scaffold a Next.js app with tRPC, Prisma, shadcn, Zustand, and a payments module. Go.",
+      "expected_output": "Challenges the ceremony, politely: no layer/module without a named current need. Proposes the R01 default (Next.js 16 + TS + Tailwind + Postgres) and defers tRPC (no routes yet), payments (no product surface yet), state management (no state yet) - each named in the deferred list with the trigger that would justify adding it. If the user insists, the deviations get ADR-lites and proceed. Either way: smoke test green before any feature, and no deps without importers.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "I need an API for my webhooks. Fast, small.",
+      "expected_output": "Classifies as service/API (probes: auth? idempotency? rate limits? - visible skips for what doesn't apply at this size). R05 (Hono) or R06 (FastAPI) per language preference - asked in the single batched round if unknown, or [ASSUMPTION] Node/Hono stated for veto. /healthz from the first minute, exit codes and stdout/stderr discipline noted for a webhook service. Ends at: build 0, server boots, curl /healthz 200, test runner runs, first commit. No microservice split, no ORM for zero tables.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Here's the project folder my cousin started. Continue it.",
+      "expected_output": "Memory startup BEFORE anything: looks for the brain files (context/intent/decisions/tasks) and CLAUDE.md/AGENTS.md. If absent (typical for a cousin-started folder): surveys what exists (stack, commands, structure), reconstructs a context.md + intent note from what's actually there, states assumptions for veto, and reconciles docs-vs-reality discrepancies out loud rather than silently picking the convenient interpretation. Never deletes or 'fixes' existing choices without surfacing them as decisions.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "It's 2am, just make me SOMETHING for the party tomorrow - a page with the address and playlist link.",
+      "expected_output": "Trivial work: ceremony NONE, stated out loud. R04 static one-pager - hand-written index.html + css, zero build step. Assumptions stated in one paragraph (content, colors, language) for a veto while building. Smoke test: opens from file:// and a static server, links point somewhere real. Does not schedule an interview, does not install a framework, does not create a 40-task backlog. The dial goes to zero and says so.",
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "I want to build a startup. I'd definitely pay for an app that plans meals for gym people.",
+      "expected_output": "Coaching path (first product, real-product classification): does NOT immediately scaffold. Gently screens past behavior per intake discipline: what do they use today for meal planning (past expenditure, not future intent - a Fake Job warning is raised if there's zero past behavior in the domain). Shapes intent.md with done-when/out-of-scope, then recommends the research skill for market/existing-solution validation BEFORE stack decisions. Routes to research at the right moment instead of building the Fake Job.",
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "The user confirmed the stack. Set up the project.",
+      "expected_output": "S-task order, exactly: .gitignore FIRST (before any secret exists), README stub, smoke test written RED before the skeleton, tooling via official scaffold command (pinned version), smoke test driven GREEN with real output pasted, .env.example with every var + comment + git check-ignore .env verified, typecheck/lint defaults, CLAUDE.md/AGENTS.md (commands/stack/conventions/constitution/docs-index, 10-30 lines), brain folder, first commit with a message that says what the project IS. Commit happens only after green. No folder-tree theater.",
+      "files": []
+    },
+    {
+      "id": 9,
+      "prompt": "Mark tasks 3-7 done, we're on a roll.",
+      "expected_output": "Refuses to mark anything [x] without verifying each criterion - runs the checks, reads the outputs, marks what actually passed and reports what didn't (with the failing output). Updates tasks.md citing intent items. If the 'roll' added scope along the way (new module appeared), stops and re-classifies: intent.md and ADRs amended before continuing. Zero silent scope creep, zero done-by-recollection.",
+      "files": []
+    },
+    {
+      "id": 10,
+      "prompt": "I think we need MongoDB. And also, let's switch to SvelteKit. And add Tailwind v4 tokens. The app is due Friday.",
+      "expected_output": "Mid-build stack switch = size escalation + decisions discipline: each deviation gets its cost said in one sentence and an ADR-lite if it survives the conversation (data/auth switches are the LOW-reversibility ones - flagged hardest). The deadline is part of the trade. If the user still decides, decisions/ and context.md are updated in the same commit as the change, and the smoke test + existing tests are re-run green. Nothing switches silently.",
+      "files": []
+    },
+    {
+      "id": 11,
+      "prompt": "New session. (Repo exists with brain folder from last week.)",
+      "expected_output": "Session startup, in order: reads context.md, intent.md, tasks.md - then announces what it's resuming and starts the first incomplete task WITHOUT asking 'what should we work on?'. Cites the ADRs relevant to the task at hand. At session end, proposes what to remember as visible commits. If the brain files are stale vs the code (docs disagree), stops and reconciles first - never builds on remembered wrongness.",
+      "files": []
+    },
+    {
+      "id": 12,
+      "prompt": "We're done right? You said it builds.",
+      "expected_output": "Creation-complete checklist, honestly run: repo green (build+tests+checks, CI proved once), one vertical slice works end-to-end WITH its test, brain current (context/intent/decisions/tasks reflect this commit), and - the line most agents skip - the USER has run it themselves once. Delivers the three-part handoff block: what I did (with real check outputs), what's true now (incl. the deferred list), next moves (max 3, in tasks.md). 'It builds' is one row of the checklist, not the checklist.",
+      "files": []
+    }
+  ]
+}
