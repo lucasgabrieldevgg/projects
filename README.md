@@ -1,8 +1,14 @@
+<p align="center"><img src="assets/logo.svg" width="72" alt="projects logo"></p>
+
 # projects
 
-Uma big skill de **criação de projetos** — transforma "me cria um projeto" num repo que builda, sobe, testa e lembra. Nasceu do merge das melhores skills de project-creation/spec-driven encontradas no GitHub numa só disciplina: o pensamento antes do código, o esqueleto que se prova sozinho, e a memória que sobrevive à sessão.
+> Project creation as a discipline — repos that build, boot, test, and remember.
+
+**English** · [Português](README.pt-BR.md)
 
 A big skill for **project creation** — turns "make me a project" into a repo that builds, boots, tests, and remembers. Born from merging the best project-creation/spec-driven skills found on GitHub into one discipline: the thinking before the code, the skeleton that proves itself, and the memory that outlives the session.
+
+Uma big skill de **criação de projetos** — transforma "me cria um projeto" num repo que builda, sobe, testa e lembra. Nasceu do merge das melhores skills de project-creation/spec-driven encontradas no GitHub numa só disciplina: o pensamento antes do código, o esqueleto que se prova sozinho, e a memória que sobrevive à sessão.
 
 ```
 O agente que cria projetos é brilhante numa sessão e amnésico na seguinte.
