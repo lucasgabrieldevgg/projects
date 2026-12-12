@@ -1,7 +1,7 @@
 ---
 description: projects — project creation as a discipline: intent before artifacts (one batched interview, product-type classification, well-defined intent, zero dangling), boring-by-default decisions with ADR-lites and a constitution, scaffold proven by a green smoke test (build+boot+test+migrate), passive context in CLAUDE.md/AGENTS.md, the brain folder so decisions outlive the session, task discipline and traceability. Apply when creating, starting, scaffolding, or setting up any project.
 globs:
-alwaysApply: true
+alwaysApply: false
 ---
 
 # projects (Cursor rules export)
