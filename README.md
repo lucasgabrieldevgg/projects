@@ -30,7 +30,7 @@ smoke tests that prove the skeleton, and files that remember.
 
 Install it as an agent skill (Claude Code, GLM, Cursor via export) and invoke it on any creation request: "start a project", "scaffold X", "I have an idea for...". The router (`SKILL.md`) points to the right reference for the moment of the work.
 
-Install the sibling skills in the collection for full routing: `research` (validate before building), `craftsmanship` (quality during), `security` (before the first deploy), `motion` / `video` / `threed` (domain resources) — all at github.com/lucasgabrieldevgg.
+Install the sibling skills in the collection for full routing: `research` (validate before building), `craftsmanship` (quality during), `security` (before the first deploy), `motion` / `video` / `threed` (domain resources) — all at github.com/lucsdevgg.
 
 ## Structure
 

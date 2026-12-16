@@ -30,7 +30,7 @@ smoke tests que provam o esqueleto, e arquivos que lembram.
 
 Instale como skill de agente (Claude Code, GLM, Cursor via export) e invoque em qualquer pedido de criação: "me cria um projeto", "start a project", "scaffold X", "I have an idea for...". O router (`SKILL.md`) aponta a referência certa para o momento do trabalho.
 
-Instale as skills irmãs da coleção para o roteamento completo: `research` (validar antes de construir), `craftsmanship` (qualidade durante), `security` (antes do primeiro deploy), `motion` / `video` / `threed` (recursos de domínio) — todas em github.com/lucasgabrieldevgg.
+Instale as skills irmãs da coleção para o roteamento completo: `research` (validar antes de construir), `craftsmanship` (qualidade durante), `security` (antes do primeiro deploy), `motion` / `video` / `threed` (recursos de domínio) — todas em github.com/lucsdevgg.
 
 ## Estrutura
 
