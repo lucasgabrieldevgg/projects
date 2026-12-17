@@ -9,7 +9,7 @@ All versions live-verified 2026-10-15. Each recipe: when to use it, the creation
 **When**: any app with a server, data, or auth — the default of defaults.
 **Create**: `pnpm dlx create-next-app@16.4.1 <name> --typescript --tailwind --app --eslint` (App Router, src dir). Postgres via committed `docker-compose.yml` + Prisma (or the ORM named in decisions) with `pnpm dlx prisma migrate dev` as the migration step.
 **Smoke test**: `pnpm build` exits 0 · `pnpm dev` serves `/` with real content (not the template hero — replace it as the first slice) · `pnpm test` runs · `pnpm dlx prisma migrate dev` applies.
-**Resist adding**: tRPC/GraphQL layers, a component library beyond what the first slice imports, i18n scaffolding for languages that don't exist yet, an admin area.
+**Resist adding**: tRPC/GraphQL layers, a component library beyond what the first slice imports, i18n scaffolding for languages that don't exist yet (exception: Lucas's house i18n pattern — EN original + first-open selector + `localStorage` — is a known requirement, scaffold it), an admin area.
 
 ## R02 — Vite SPA (client-only tool)
 

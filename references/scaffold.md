@@ -49,7 +49,7 @@ So `CLAUDE.md`/`AGENTS.md` is written at scaffold time, 10–30 lines, never a n
 ## Stack (decided, see decisions/)
 Next.js 16 App Router + Postgres + Prisma · deploy: Vercel
 ## Conventions
-- PT-BR UI text; English code and comments
+- English-original UI with house i18n (selector on first open, `localStorage`, dictionary parity — see SKILL.md); English code and comments
 - features in src/features/<name>/, shared only after 2nd importer
 ## Constitution
 - tests gate merges · no dependency without an importer · errors surface, never swallowed

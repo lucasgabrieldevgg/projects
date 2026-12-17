@@ -1,7 +1,7 @@
 ---
 name: projects
 description: "Project creation as a discipline: 'make me a project' becomes a repo that builds, boots, tests, and remembers. TRACK 1 INTAKE: one batched interview, product classification, well-defined intent (true when done / must not change / out of scope), zero-dangling (resolved/deferred with owner+date, never invented). TRACK 2 DECISIONS: boring-by-default stack (versions live-verified), ADR-lites, constitution, right-sized artifacts, ceremony-requires-need. TRACK 3 SCAFFOLD: done only when it builds, boots, tests, and migrates (green smoke test, never a folder tree), context in CLAUDE.md/AGENTS.md, env/secrets discipline, first commit after smoke test. TRACK 4 MEMORY & HANDOFF: brain folder (context/decisions/tasks), session-startup order, never mark done unverified, fresh-context review, sibling routing. Use for ANY project-creation request: 'make me a project', 'create a new app', 'scaffold X', 'I have an idea', 'what stack', 'new repo setup', 'build from scratch' — even 'build me something'."
-version: 1.0.0
+version: 1.1.0
 license: MIT for the synthesis; upstream content keeps its own licenses - see ATTRIBUTION.md
 ---
 
@@ -51,6 +51,19 @@ Rule of thumb: thinking work → intake then decisions; mechanical creation → 
 ## The loop in one breath
 
 **Listen** (brain dump, then ONE batched question round — past behavior, not future intent) → **Shape** (classify product type → write the intent: done-when / must-not-change / out-of-scope, zero dangling) → **Decide** (boring defaults, deviations get ADR-lites, principles get a constitution) → **Scaffold** (matching recipe → smoke test red → skeleton → smoke test green → first commit) → **Wire** (brain folder + foundations: env, errors, tests, CI-lite, baselines) → **Slice** (one vertical path end-to-end, with its test) → **Handoff** (tasks with criteria, next moves, deferred list — user runs it once themselves).
+
+## House i18n pattern — Lucas (2026-12-17)
+
+For Lucas's user-facing products, unless he says otherwise: **English is the
+original/default language**, a language selector appears on first open, the
+choice persists in `localStorage`, applies consistently across pages and
+sessions, the selector stays reachable (settings/globe), `<html lang>`
+follows the choice, and each language has one string dictionary with the
+same keys (parity test). This overrides generic "PT-BR UI by default" and
+"resist i18n scaffolding" advice for his products — the second language is
+a known requirement, not speculation. Acceptance: first-open selector,
+reload persistence, full-surface switch, no wrong-language flash, no
+hardcoded UI strings outside the dictionaries.
 
 ## Hard rules
 

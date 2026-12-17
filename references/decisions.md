@@ -68,7 +68,7 @@ The one-question test for whether a decision needs an ADR: *will a future sessio
 Five to eight project principles that gate every later change — the project's laws, kept in `context.md`:
 
 - What gates a merge (tests green? typecheck? one human review?)
-- What is always true (accessible contrast? PT-BR UI text? no tracking? offline-first?)
+- What is always true (accessible contrast? house i18n EN-original? no tracking? offline-first?)
 - What is never added (no service without a health check; no dependency without an importer; no auth shortcut "just for now")
 
 The constitution is short because it is read at every session start (see `memory.md`) — a constitution nobody re-reads is decoration.

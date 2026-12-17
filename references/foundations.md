@@ -23,7 +23,7 @@ One CI job, not twelve. One logger, not a logging strategy. The point at v0 is t
 - Errors surface in exactly one place per runtime (the app's error boundary, the API's error middleware) — never swallowed, never `console.log`-and-continue.
 - Fail loud in dev, graceful in prod: the same error path, different verbosity.
 - Logs are structured and greppable (`{level, msg, requestId, ...}`), one line per event worth reading later. Logging everything is the same as logging nothing, at higher cost.
-- The user-facing error message is written once, in the UI language (PT-BR per constitution) — error text is product text.
+- The user-facing error message is written once, in the UI language (house i18n: English original, dictionary per language — SKILL.md) — error text is product text.
 
 ## 3 · The test harness grows from the smoke test
 

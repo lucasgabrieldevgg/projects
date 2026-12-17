@@ -6,7 +6,7 @@ alwaysApply: false
 
 # projects (Cursor rules export)
 
-The condensed form of the `projects` skill — the full skill lives at github.com/lucasgabrieldevgg/projects; this file carries the operating rules.
+The condensed form of the `projects` skill — the full skill lives at github.com/lucsdevgg/projects; this file carries the operating rules.
 
 ## The projects contract
 
@@ -45,4 +45,6 @@ Web app → Next.js 16.4.1 + TS 7.0.2 + Tailwind + Postgres · SPA → Vite 8.3.
 Folder-tree theater · deps without importers · config perfectionism · commit before green · .env "temporarily" committed · secret stack switches · drip interrogation · spec theater on trivial work · 40-task backlog at day one · done-by-file-existence · silent scope creep · retrofit auth · logging everything · CI cathedral at v0 · chat-as-memory · memory as diary · premature shared abstraction · the unread 30-file brain.
 
 ---
-Sources & attribution: this export condenses the `projects` skill (github.com/lucasgabrieldevgg/projects), an original synthesis (MIT) merging genkovich/sdd (MIT), nurettincoban/ai-prd-workflow (MIT), github/spec-kit (MIT), bmad-code-org/BMAD-METHOD (MIT), webdevtodayjason/context-forge (MIT), mohitagw15856/pm-claude-skills (MIT), mattgierhart/PRD-driven-context-engineering (MIT), FredAntB/Spec-Driven-Development (MIT), withkynam/vibecode-pro-max-kit (MIT), athola/claude-night-market (MIT), waynesutton/builder-skills (Apache-2.0), Klerith/fernando-skills (MIT), with concept-only credit to zamesin/Next-Move-Theory-Canon-and-Skills (CC BY-NC-SA, not merged), hmohamed01/Claude-Code-Scaffolding-Skill (no license, not merged) and anthropics/skills (no license — format concept). Package versions live-verified 2026-10-15. Full credits: ATTRIBUTION.md in the repo.
+Sources & attribution: this export condenses the `projects` skill (github.com/lucsdevgg/projects), an original synthesis (MIT) merging genkovich/sdd (MIT), nurettincoban/ai-prd-workflow (MIT), github/spec-kit (MIT), bmad-code-org/BMAD-METHOD (MIT), webdevtodayjason/context-forge (MIT), mohitagw15856/pm-claude-skills (MIT), mattgierhart/PRD-driven-context-engineering (MIT), FredAntB/Spec-Driven-Development (MIT), withkynam/vibecode-pro-max-kit (MIT), athola/claude-night-market (MIT), waynesutton/builder-skills (Apache-2.0), Klerith/fernando-skills (MIT), with concept-only credit to zamesin/Next-Move-Theory-Canon-and-Skills (CC BY-NC-SA, not merged), hmohamed01/Claude-Code-Scaffolding-Skill (no license, not merged) and anthropics/skills (no license — format concept). Package versions live-verified 2026-10-15. Full credits: ATTRIBUTION.md in the repo.
+
+House i18n (Lucas): English original/default, selector on first open, choice in `localStorage`, `<html lang>` follows, dictionary parity test, no hardcoded UI strings.
